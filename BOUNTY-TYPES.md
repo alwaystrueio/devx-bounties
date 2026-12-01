@@ -4,11 +4,11 @@ The [Phase 1](BOUNTY-PROPOSAL.md#phase-1-proposed-allocation) and [Phase 2](BOUN
 
 ## Maintainer bounties
 
-The main deliverable is a contribution to [Cardano Dev Skills](https://github.com/cardano-foundation/cardano-dev-skills) that adds or improves one versioned developer workflow. Give it a public entry point with setup, inputs, the command to run and the expected result. Pair the guidance with a runnable example and executable check in the tool's upstream repository.
+The main deliverable is a developer harness for the project. The contribution to [Cardano Dev Skills](https://github.com/cardano-foundation/cardano-dev-skills) gives developers and coding agents a public starting point for the tool. It organizes the setup, supported versions, authoritative references and task guidance. The tool's upstream repository supplies the example, fixture and executable check that the harness points to.
 
-The reviewer should reproduce the result from a clean checkout using a local fixture or mock. Give two different coding agents the same entry URL and task prompt in fresh sessions. Record whether each agent found the instructions, ran the workflow and needed help.
+Demonstrate the harness with one task from the linked bounty type. Give two different coding agents the same entry URL and task prompt in fresh sessions. Record whether each agent found the right guidance, ran the example and needed help. The reviewer should be able to reproduce the result from a clean checkout using a local fixture or mock.
 
-For a follow-up, update the Cardano Dev Skills workflow for one changed input, version, runtime or service condition against a pinned baseline. Add a check for the expected result or diagnostic. Use the project’s existing test entry point where practical.
+For a follow-up, extend the harness to cover one changed input, version, runtime or service condition against a pinned baseline. Update the Cardano Dev Skills guidance and add a check for the expected result or diagnostic. Use the project’s existing test entry point where practical.
 
 ### [Validator tooling](bounty-types/validator-tooling.md)
 

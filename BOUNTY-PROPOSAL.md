@@ -2,9 +2,9 @@
 
 Draft for maintainer review · 1 December 2026
 
-Make common Cardano development tasks easier to find, run and verify. Phase 1 proposes adding developer workflows to Cardano Dev Skills, backed by runnable examples and checks in the tool repos. Phase 2 proposes updating those workflows for a distinct maintenance or compatibility case against a pinned baseline. Each phase also includes two shared DevX proposals.
+Phase 1 proposes building or improving a developer harness around each selected project. The harness gives developers and coding agents a starting point in Cardano Dev Skills and leads them to version-matched guidance, examples and checks. One runnable task demonstrates that the pieces work together. Phase 2 extends the harness with a distinct maintenance or compatibility case. Each phase also includes two shared DevX proposals.
 
-Use the same [bounty type guide](BOUNTY-TYPES.md) across projects. For example, off-chain SDKs use the same test ADA payment brief and review checks. Each maintainer fills in the supported version, fixture and SDK step when scoping the upstream issue.
+Use the same [bounty type guide](BOUNTY-TYPES.md) across projects. For example, each off-chain SDK gets guidance for its own tool, and each uses a test ADA payment to demonstrate that its harness works. The maintainer selects the supported version, fixture and SDK step when scoping the upstream issue.
 
 ## Phase 1 proposed allocation
 
