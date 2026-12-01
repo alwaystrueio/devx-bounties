@@ -4,11 +4,11 @@ The [Phase 1](BOUNTY-PROPOSAL.md#phase-1-proposed-allocation) and [Phase 2](BOUN
 
 ## Maintainer bounties
 
-For a new workflow, pin the supported release and link to a public entry point with setup, inputs, the command to run and the expected result. Deliver an upstream example and an executable check, plus matching guidance for [Cardano Dev Skills](https://github.com/cardano-foundation/cardano-dev-skills).
+The main deliverable is a contribution to [Cardano Dev Skills](https://github.com/cardano-foundation/cardano-dev-skills) that adds or improves one versioned developer workflow. Give it a public entry point with setup, inputs, the command to run and the expected result. Pair the guidance with a runnable example and executable check in the tool's upstream repository.
 
 The reviewer should reproduce the result from a clean checkout using a local fixture or mock. Give two different coding agents the same entry URL and task prompt in fresh sessions. Record whether each agent found the instructions, ran the workflow and needed help.
 
-For a follow-up, agree one changed input, version, runtime or service condition against a pinned baseline. Add a check for the expected result or diagnostic and update the relevant guidance. Use the project’s existing test entry point where practical.
+For a follow-up, update the Cardano Dev Skills workflow for one changed input, version, runtime or service condition against a pinned baseline. Add a check for the expected result or diagnostic. Use the project’s existing test entry point where practical.
 
 ### [Validator tooling](bounty-types/validator-tooling.md)
 
