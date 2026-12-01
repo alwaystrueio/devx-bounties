@@ -25,7 +25,7 @@ Use the same [bounty type guide](BOUNTY-TYPES.md) across projects. For example, 
 | Docs Drift | [Docs Drift](bounty-types/docs-drift.md) | 3,000 |
 | Protocol Parameter Alert | [Protocol Parameter Alert](bounty-types/protocol-parameter-alert.md) | 3,000 |
 | **Proposed subtotal** | **12 project proposals and 2 shared proposals** | **23,500** |
-| Unassigned | Pending reassignment | 1,500 |
+| Unassigned | [Dolos is first to scope](#replacement-candidates) | 1,500 |
 | **Phase budget** | | **25,000** |
 
 Project proposals total **US$17,500** and shared proposals total **US$6,000**. The US$1,250 project estimate assumes an existing fixture. US$1,500 covers a new fixture or an extra runtime check. US$1,750 includes downstream compatibility verification. Each proposed amount is subject to scope and funding approval.
@@ -52,10 +52,23 @@ For each project, use the follow-up guidance in the linked brief. Agree one chan
 | Issue Triage | [Issue Triage](bounty-types/issue-triage.md) | 2,000 |
 | Shared Workflow Check | [Shared Workflow Check](bounty-types/shared-workflow-check.md) | 2,000 |
 | **Proposed subtotal** | **13 project proposals and 2 shared proposals** | **23,250** |
-| Unassigned | Pending reassignment | 1,750 |
+| Unassigned | [Tx3 or Cardano Multiplatform Lib](#replacement-candidates) | 1,750 |
 | **Phase budget** | | **25,000** |
 
 Phase 2 proposes **US$19,250** for project work and **US$4,000** for shared work. The **US$50,000** budget across both phases includes **US$46,750** in proposals and **US$3,250** unassigned. Dingo remains conditional on scope validation and a separate selection decision. Shared Workflow Check is an optional proposal within the Phase 2 total. Each amount is subject to scope and funding approval.
+
+## Replacement candidates
+
+Scope the candidates below against the available phase budget. Confirm a distinct gap, maintainer capacity, a reviewer and funding approval before assigning funds.
+
+| Phase | Candidate | Bounty type | Suggested USD | Scoping priority |
+| --- | --- | --- | ---: | --- |
+| 1 | [Dolos](https://github.com/txpipe/dolos) | [Chain data and indexing](bounty-types/chain-data-and-indexing.md) | 1,500 | Scope first. Demonstrate startup and one read query with a new fixture. |
+| 2 | [Tx3](https://github.com/tx3-lang/tx3) | [Transaction and wallet SDKs](bounty-types/transaction-and-wallet-sdks.md) | 1,250–1,500 | Scope first for transaction building. Check one compatibility change and use the higher estimate if a new fixture or runtime check is needed. |
+| 2 | [Cardano Multiplatform Lib](https://github.com/dcSpark/cardano-multiplatform-lib) | [Transaction encoding and inspection](bounty-types/transaction-encoding-and-inspection.md) | 1,500 | Alternative for the same opening. Confirm a Rust/JS serialization gap with a scope distinct from Pallas and CQuisitor. |
+| 1 or 2 | [Aiken Design Patterns](https://github.com/Anastasia-Labs/aiken-design-patterns) | [Validator tooling](bounty-types/validator-tooling.md) | 1,250–1,500 | Validator fallback if OpShin's scope cannot be confirmed. Check that the proposed work is distinct from existing Aiken work. |
+
+Choose one Phase 2 option and retain any unused balance. When scoping with TxPipe, keep Dolos focused on startup and querying and Pallas on transaction decoding.
 
 ## From proposal to issue
 
