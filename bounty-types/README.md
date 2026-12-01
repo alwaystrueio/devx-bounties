@@ -1,16 +1,15 @@
 # Bounty type guide
 
-The [Phase 1](../BOUNTY-PROPOSAL.md#phase-1-proposed-allocation) and [Phase 2](../BOUNTY-PROPOSAL.md#phase-2-proposed-allocation) proposals map projects to these reusable briefs. Use the type’s task and checks to scope the upstream issue.
+The [Phase 1](../BOUNTY-PROPOSAL.md#phase-1-proposed-allocation) and [Phase 2](../BOUNTY-PROPOSAL.md#phase-2-proposed-allocation) allocations map projects to these briefs. [Phase 3](../BOUNTY-PROPOSAL.md#phase-3-autonomous-maintenance) proposes autonomous maintenance for maintainer bounties.
 
 ## Maintainer bounties
 
 Scope these bounties with the responsible tool maintainer. [Browse Maintainer briefs](maintainers/).
 
-The main deliverable is a developer harness for the project. The contribution to [Cardano Dev Skills](https://github.com/cardano-foundation/cardano-dev-skills) gives developers and coding agents a public starting point for the tool. It organizes the setup, supported versions, authoritative references and task guidance. The tool's upstream repository supplies the example, fixture and executable check that the harness points to.
+The project’s [Cardano Dev Skills](https://github.com/cardano-foundation/cardano-dev-skills) entry point leads to setup, supported versions, references and task guidance. Link the upstream example, fixture and executable check. Give reviewers the command and expected result for a clean-checkout run.
 
-Demonstrate the harness with one task from the linked bounty type. Give two different coding agents the same entry URL and task prompt in fresh sessions. Record whether each agent found the right guidance, ran the example and needed help. The reviewer should be able to reproduce the result from a clean checkout using a local fixture or mock.
-
-For a follow-up, extend the harness to cover one changed input, version, runtime or service condition against a pinned baseline. Update the Cardano Dev Skills guidance and add a check for the expected result or diagnostic. Use the project’s existing test entry point where practical.
+- **Phase 1** demonstrates the harness with one task. Give two different coding agents the same entry URL and prompt in fresh sessions. Record whether each found the guidance, ran the example and needed help.
+- **Phase 2** extends the harness for one changed input, version, runtime or service condition. Start from the published harness or a pinned baseline. Update the guidance and assert the expected result or diagnostic.
 
 ### [Validator tooling](maintainers/validator-tooling.md)
 
@@ -21,6 +20,14 @@ For a follow-up, extend the harness to cover one changed input, version, runtime
 ### [Chain data and indexing](maintainers/chain-data-and-indexing.md)
 
 ### [Local devnets](maintainers/local-devnets.md)
+
+### Phase 3 · Demonstrate autonomous maintenance
+
+Demonstrate one maintenance routine that runs from an agreed trigger through a reviewable harness update. Use a release, dependency change, or another upstream event and show how a reviewer can replay it.
+
+- [ ] Replay a controlled change that makes a version pin, instruction, example, or fixture stale.
+- [ ] Show the routine detect the change, run the relevant checks, draft an update, and verify it without manual steps after the trigger.
+- [ ] Keep the trigger, test results, and proposed diff as review evidence. If verification fails, report the failing check. Document how to rerun the workflow. Follow the project's review process for merging changes.
 
 ## Open bounties
 

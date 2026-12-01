@@ -2,7 +2,7 @@
 
 Draft for maintainer review · 1 December 2026
 
-Phase 1 proposes building or improving a developer harness around each selected project. The harness gives developers and coding agents a starting point in Cardano Dev Skills and leads them to version-matched guidance, examples and checks. One runnable task demonstrates that the pieces work together. Phase 2 extends the harness with a distinct maintenance or compatibility case. Each phase also includes two [open bounty proposals](bounty-types/README.md#open-bounties) for shared developer tooling.
+Phase 1 builds or improves each project’s developer harness in Cardano Dev Skills. Phase 2 extends it with a maintenance or compatibility case. [Phase 3](#phase-3-autonomous-maintenance) proposes a demonstrated way for maintainers to keep the harness current automatically. Phases 1 and 2 each include two [open bounty proposals](bounty-types/README.md#open-bounties) for shared developer tooling.
 
 Use the same [bounty type guide](bounty-types/README.md) across projects. For example, each off-chain SDK gets guidance for its own tool, and each uses a test ADA payment to demonstrate that its harness works. The maintainer selects the supported version, fixture and SDK step when scoping the upstream issue.
 
@@ -55,7 +55,13 @@ For each project, use the follow-up guidance in the linked brief. Agree one chan
 | Unassigned | [Tx3 or Cardano Multiplatform Lib](#replacement-candidates) | 1,750 |
 | **Phase budget** | | **25,000** |
 
-Phase 2 proposes **US$19,250** for project work and **US$4,000** for shared work. The **US$50,000** budget across both phases includes **US$46,750** in proposals and **US$3,250** unassigned. Dingo remains conditional on scope validation and a separate selection decision. Shared Workflow Check is an optional proposal within the Phase 2 total. Each amount is subject to scope and funding approval.
+Phase 2 proposes **US$19,250** for project work and **US$4,000** for shared work. The **US$50,000** budget across Phases 1 and 2 includes **US$46,750** in proposals and **US$3,250** unassigned. Dingo remains conditional on scope validation and a separate selection decision. Shared Workflow Check is an optional proposal within the Phase 2 total. Each amount is subject to scope and funding approval.
+
+## Phase 3 autonomous maintenance
+
+For a maintainer bounty, demonstrate a routine that detects an agreed change, runs the harness checks, and prepares and verifies a proposed update for review. For example, a compiler release can trigger a validator fixture run and a draft update to the version pin or Cardano Dev Skills guidance.
+
+Use the [shared Phase 3 checks](bounty-types/README.md#phase-3--demonstrate-autonomous-maintenance) and the demonstration in the relevant maintainer brief. Phase 3 scopes require separate funding approval.
 
 ## Replacement candidates
 
