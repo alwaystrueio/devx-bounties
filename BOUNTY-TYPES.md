@@ -1,6 +1,6 @@
 # Bounty type guide
 
-The [proposal](BOUNTY-PROPOSAL.md#phase-1-proposed-allocation) maps projects to these reusable briefs. Use the type’s task and checks, then agree the project inputs with the maintainer in the upstream issue.
+The [Phase 1](BOUNTY-PROPOSAL.md#phase-1-proposed-allocation) and [Phase 2](BOUNTY-PROPOSAL.md#phase-2-proposed-allocation) proposals map projects to these reusable briefs. Use the type’s task and checks, then agree the project inputs with the maintainer in the upstream issue.
 
 ## Maintainer bounties
 
