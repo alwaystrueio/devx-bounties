@@ -15,7 +15,6 @@ Use the same [bounty type guide](BOUNTY-TYPES.md) across projects. For example, 
 | [Scalus](https://scalus.org/docs/get-started/ai-assisted-development) | [Validator tooling](bounty-types/validator-tooling.md) | 1,250 |
 | [Evolution SDK](https://github.com/IntersectMBO/evolution-sdk) | [Transaction and wallet SDKs](bounty-types/transaction-and-wallet-sdks.md) | 1,500 |
 | [UTxOS](https://github.com/utxos-dev/utxos-sdk) | [Transaction and wallet SDKs](bounty-types/transaction-and-wallet-sdks.md) | 1,500 |
-| [Cardano Serialization Lib](https://github.com/Emurgo/cardano-serialization-lib) | [Transaction encoding and inspection](bounty-types/transaction-encoding-and-inspection.md) | 1,500 |
 | [CQuisitor](https://github.com/cardananium/cquisitor) | [Transaction encoding and inspection](bounty-types/transaction-encoding-and-inspection.md) | 1,500 |
 | [Pallas](https://github.com/txpipe/pallas) | [Transaction encoding and inspection](bounty-types/transaction-encoding-and-inspection.md) | 1,750 |
 | [Yaci Store](https://github.com/bloxbean/yaci-store) | [Chain data and indexing](bounty-types/chain-data-and-indexing.md) | 1,500 |
@@ -25,9 +24,11 @@ Use the same [bounty type guide](BOUNTY-TYPES.md) across projects. For example, 
 | [Cardanoscan API](https://github.com/StricaHQ/cardanoscan-python) | [Chain data and indexing](bounty-types/chain-data-and-indexing.md) | 1,500 |
 | Docs Drift | [Docs Drift](bounty-types/docs-drift.md) | 3,000 |
 | Protocol Parameter Alert | [Protocol Parameter Alert](bounty-types/protocol-parameter-alert.md) | 3,000 |
-| **Total** | **13 project proposals and 2 shared proposals** | **25,000** |
+| **Proposed subtotal** | **12 project proposals and 2 shared proposals** | **23,500** |
+| Unassigned | Pending reassignment | 1,500 |
+| **Phase budget** | | **25,000** |
 
-Project proposals total **US$19,000** and shared proposals total **US$6,000**. The US$1,250 project estimate assumes an existing fixture. US$1,500 covers a new fixture or an extra runtime check. US$1,750 includes downstream compatibility verification. Each proposed amount is subject to scope and funding approval.
+Project proposals total **US$17,500** and shared proposals total **US$6,000**. The US$1,250 project estimate assumes an existing fixture. US$1,500 covers a new fixture or an extra runtime check. US$1,750 includes downstream compatibility verification. Each proposed amount is subject to scope and funding approval.
 
 ## Phase 2 proposed allocation
 
@@ -40,7 +41,6 @@ For each project, use the follow-up guidance in the linked brief. Agree one chan
 | [Scalus](https://scalus.org/docs/get-started/ai-assisted-development) | [Validator tooling](bounty-types/validator-tooling.md) | 1,500 |
 | [Evolution SDK](https://github.com/IntersectMBO/evolution-sdk) | [Transaction and wallet SDKs](bounty-types/transaction-and-wallet-sdks.md) | 1,500 |
 | [UTxOS](https://github.com/utxos-dev/utxos-sdk) | [Transaction and wallet SDKs](bounty-types/transaction-and-wallet-sdks.md) | 1,500 |
-| [Cardano Serialization Lib](https://github.com/Emurgo/cardano-serialization-lib) | [Transaction encoding and inspection](bounty-types/transaction-encoding-and-inspection.md) | 1,750 |
 | [Pallas](https://github.com/txpipe/pallas) | [Transaction encoding and inspection](bounty-types/transaction-encoding-and-inspection.md) | 1,250 |
 | [cardano-hw-cli](https://github.com/vacuumlabs/cardano-hw-cli) | [Transaction encoding and inspection](bounty-types/transaction-encoding-and-inspection.md) | 1,250 |
 | [Yaci Store](https://github.com/bloxbean/yaci-store) | [Chain data and indexing](bounty-types/chain-data-and-indexing.md) | 1,500 |
@@ -51,9 +51,11 @@ For each project, use the follow-up guidance in the linked brief. Agree one chan
 | [Dingo](https://github.com/blinklabs-io/dingo) | [Local devnets](bounty-types/local-devnets.md) | 1,500 |
 | Issue Triage | [Issue Triage](bounty-types/issue-triage.md) | 2,000 |
 | Shared Workflow Check | [Shared Workflow Check](bounty-types/shared-workflow-check.md) | 2,000 |
-| **Total** | **14 project proposals and 2 shared proposals** | **25,000** |
+| **Proposed subtotal** | **13 project proposals and 2 shared proposals** | **23,250** |
+| Unassigned | Pending reassignment | 1,750 |
+| **Phase budget** | | **25,000** |
 
-Phase 2 proposes **US$21,000** for project work and **US$4,000** for shared work. Both phases total **US$50,000 proposed**. Dingo remains conditional on scope validation and a separate selection decision. Shared Workflow Check is an optional proposal within the Phase 2 total. Each amount is subject to scope and funding approval.
+Phase 2 proposes **US$19,250** for project work and **US$4,000** for shared work. The **US$50,000** budget across both phases includes **US$46,750** in proposals and **US$3,250** unassigned. Dingo remains conditional on scope validation and a separate selection decision. Shared Workflow Check is an optional proposal within the Phase 2 total. Each amount is subject to scope and funding approval.
 
 ## From proposal to issue
 
