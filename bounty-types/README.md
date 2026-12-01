@@ -26,7 +26,7 @@ For a follow-up, extend the harness to cover one changed input, version, runtime
 
 These shared DevX bounties invite proposals for improvements that can serve multiple projects. [Browse Open briefs](open/).
 
-For shared workflows, agree the source or inputs, trigger, sample run, expected output and handover instructions. Use a saved fixture or replay where possible so reviewers can reproduce the result.
+To propose a scope, identify where the workflow would live, what triggers it, which source it reads, and what a reviewer should see in a sample run. Use the examples below to agree a reproducible demonstration and handover with the upstream maintainer.
 
 ### [Docs Drift](open/docs-drift.md)
 

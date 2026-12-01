@@ -20,6 +20,8 @@ Link the upstream comment confirming the gap, the proposed workflow and the main
 
 Identify which issue types are hard to route consistently. Agree the labels, reviewer routes, sample issues and expected suggestions with the upstream maintainer.
 
+**Example demonstration.** A report about a broken quickstart link gets a suggested `documentation` label and a route to a docs reviewer. A report about a failed build command goes to the tooling reviewer. Each recommendation includes the issue detail that triggered the rule. Use the upstream project's actual labels and review routes for the demonstration.
+
 ## Acceptance criteria
 
 ### Demonstrate the workflow

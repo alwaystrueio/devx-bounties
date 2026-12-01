@@ -20,6 +20,8 @@ Link the upstream comment confirming the gap, the proposed workflow and the main
 
 Identify a common task that can be checked in two project recipes. Agree each recipe’s command, fixture and expected result, plus one controlled mismatch to demonstrate failure reporting.
 
+**Example demonstration.** Run a read query against known fixture data in two chain-data tool recipes. Each recipe supplies its own query command and expected record. Both pass on the first run. Change one fixture so a query returns no records. The report shows which recipe failed, identifies the query-result check, and displays the expected record and the empty response.
+
 ## Acceptance criteria
 
 ### Demonstrate the workflow

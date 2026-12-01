@@ -20,6 +20,8 @@ Link the upstream comment confirming the gap, the proposed workflow and the main
 
 Identify who needs to notice parameter changes and what information they need to take action. Agree the authoritative source, when to check it, and which recorded change will be used in the demonstration.
 
+**Example alert using illustrative values.** `maxTxSize` changes from 16,384 to 18,432 bytes, effective in epoch 700. The alert links to the source record for that change. For the actual demonstration, replay an agreed recorded change so a reviewer can compare each alert field against the source.
+
 ## Acceptance criteria
 
 ### Demonstrate the workflow

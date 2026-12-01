@@ -20,6 +20,8 @@ Link the upstream comment confirming the gap, the proposed workflow and the main
 
 Identify how a release can leave an example, command or reference stale. Agree which guidance to check, which release source governs it, and when the check should run.
 
+**Example demonstration.** Use two saved cases. One project's quickstart still uses `--output json` and the pinned release's command reference lists `--format json`. Another project's setup guide uses a configuration key that the pinned release renamed. For each case, show the stale line, the release reference, and the exact correction a maintainer could review.
+
 ## Acceptance criteria
 
 ### Demonstrate the workflow
