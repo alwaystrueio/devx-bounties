@@ -2,7 +2,7 @@
 
 The main deliverable is a developer harness for the validator tool. Its Cardano Dev Skills entry point leads developers and coding agents to the right setup, tool documentation, reference examples and checks. Compiling a validator and evaluating it against a known fixture demonstrates that the harness works.
 
-Use this brief to scope one upstream issue, then track it with the [Bounty issue template](../../.github/ISSUE_TEMPLATE/bounty.yml). Start from the [common requirements for maintainer bounties](../../BOUNTY-TYPES.md#maintainer-bounties).
+Use this brief to scope one upstream issue, then track it with the [Bounty issue template](../../.github/ISSUE_TEMPLATE/bounty.yml). Start from the [common requirements for maintainer bounties](../README.md#maintainer-bounties).
 
 ## Terms
 

@@ -2,9 +2,9 @@
 
 Draft for maintainer review · 1 December 2026
 
-Phase 1 proposes building or improving a developer harness around each selected project. The harness gives developers and coding agents a starting point in Cardano Dev Skills and leads them to version-matched guidance, examples and checks. One runnable task demonstrates that the pieces work together. Phase 2 extends the harness with a distinct maintenance or compatibility case. Each phase also includes two [open bounty proposals](BOUNTY-TYPES.md#open-bounties) for shared developer tooling.
+Phase 1 proposes building or improving a developer harness around each selected project. The harness gives developers and coding agents a starting point in Cardano Dev Skills and leads them to version-matched guidance, examples and checks. One runnable task demonstrates that the pieces work together. Phase 2 extends the harness with a distinct maintenance or compatibility case. Each phase also includes two [open bounty proposals](bounty-types/README.md#open-bounties) for shared developer tooling.
 
-Use the same [bounty type guide](BOUNTY-TYPES.md) across projects. For example, each off-chain SDK gets guidance for its own tool, and each uses a test ADA payment to demonstrate that its harness works. The maintainer selects the supported version, fixture and SDK step when scoping the upstream issue.
+Use the same [bounty type guide](bounty-types/README.md) across projects. For example, each off-chain SDK gets guidance for its own tool, and each uses a test ADA payment to demonstrate that its harness works. The maintainer selects the supported version, fixture and SDK step when scoping the upstream issue.
 
 ## Phase 1 proposed allocation
 
