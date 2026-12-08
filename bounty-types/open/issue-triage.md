@@ -48,7 +48,7 @@ Identify who currently reviews incoming issues and which triage decisions the wo
 
 ## Proposed reward
 
-Use the proposed USD amount in the [Phase 2 allocation](../../BOUNTY-PROPOSAL.md#phase-2-proposed-allocation) and confirm it against the agreed scope.
+This brief is a future bounty idea. Agree a reward and funding source during scoping.
 
 ## Proposed duration
 

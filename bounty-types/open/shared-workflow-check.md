@@ -1,6 +1,6 @@
 # Shared Workflow Check
 
-This optional Phase 2 bounty proposes one reusable check that runs the same kind of developer task against multiple projects. It reports whether each project’s recipe still works and shows which step needs attention.
+This brief proposes one reusable check that runs the same kind of developer task against multiple projects. It reports whether each project’s recipe still works and shows which step needs attention.
 
 Use this brief to scope one upstream issue, then track it with the [Bounty issue template](../../.github/ISSUE_TEMPLATE/bounty.yml). Start from the [common requirements for open bounties](../README.md#open-bounties).
 
@@ -48,7 +48,7 @@ Identify who maintains the project recipes and how the shared report would help 
 
 ## Proposed reward
 
-Use the proposed USD amount in the [Phase 2 allocation](../../BOUNTY-PROPOSAL.md#phase-2-proposed-allocation) and confirm it against the agreed scope.
+This brief is a future bounty idea. Agree a reward and funding source during scoping.
 
 ## Proposed duration
 

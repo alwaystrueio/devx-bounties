@@ -1,14 +1,36 @@
 # Cardano DevX bounty proposal
 
-Draft for maintainer review · 9 December 2026
+Draft for maintainer and contributor review · 9 December 2026
 
-Phase 1 builds or improves each project’s developer harness in Cardano Dev Skills. Phase 2 extends it with a maintenance or compatibility case. [Phase 3](#phase-3-autonomous-maintenance) proposes a demonstrated way for maintainers to keep the harness current automatically. Phases 1 and 2 each include two [open bounty proposals](bounty-types/README.md#open-bounties) for shared developer tooling.
+Open contributors build reusable evaluation and monitoring workflows. Maintainers choose a developer task and build or improve their project’s harness in Cardano Dev Skills. The [bounty type guide](bounty-types/README.md) describes the shared deliverables and review checks.
 
-Use the same [bounty type guide](bounty-types/README.md) across projects. For example, each off-chain SDK gets guidance for its own tool, and each uses a test ADA payment to demonstrate that its harness works. The maintainer selects the supported version, fixture and SDK step when scoping the upstream issue.
+## Proposed budget
+
+| Phase | Open work (USD) | Maintainer work (USD) | Total (USD) |
+| --- | ---: | ---: | ---: |
+| [Phase 1](#phase-1-proposed-allocation) | 11,000 | 14,000 | 25,000 |
+| [Phase 2](#phase-2-proposed-allocation) | 9,000 | 10,000 | 19,000 |
+| [Phase 3](#phase-3-autonomous-maintenance) | 0 | 6,000 | 6,000 |
+| **Total** | **20,000** | **30,000** | **50,000** |
+
+The first funding wave covers Phase 1. The second covers Phases 2 and 3. Amounts are proposed allocations. Confirm the scope, recipient, review route and funding before an award is posted.
 
 ## Phase 1 proposed allocation
 
-| Project or shared proposal | Bounty type | Proposed USD |
+### Open work · US$11,000
+
+| Bounty | Proposed USD |
+| --- | ---: |
+| [Docs Drift](bounty-types/open/docs-drift.md) | 2,500 |
+| [Protocol Parameter Alert](bounty-types/open/protocol-parameter-alert.md) | 2,500 |
+| [Validator tooling evaluation](bounty-types/open/evaluation-frameworks.md#validator-tooling) | 3,000 |
+| [Transaction and wallet SDK evaluation](bounty-types/open/evaluation-frameworks.md#transaction-and-wallet-sdks) | 3,000 |
+
+### Maintainer work · US$14,000
+
+Build or improve one reproducible developer workflow. Agree the exact task, fixture and expected result with the maintainer.
+
+| Project | Shared brief | Proposed USD |
 | --- | --- | ---: |
 | [OpShin](https://github.com/OpShin/opshin) | [Validator tooling](bounty-types/maintainers/validator-tooling.md) | 1,250 |
 | [Scalus](https://scalus.org/docs/get-started/ai-assisted-development) | [Validator tooling](bounty-types/maintainers/validator-tooling.md) | 1,250 |
@@ -18,64 +40,60 @@ Use the same [bounty type guide](bounty-types/README.md) across projects. For ex
 | [Pallas](https://github.com/txpipe/pallas) | [Transaction encoding and inspection](bounty-types/maintainers/transaction-encoding-and-inspection.md) | 1,750 |
 | [cardano-hw-cli](https://github.com/vacuumlabs/cardano-hw-cli) | [Transaction encoding and inspection](bounty-types/maintainers/transaction-encoding-and-inspection.md) | 1,250 |
 | [Yaci Store](https://github.com/bloxbean/yaci-store) | [Chain data and indexing](bounty-types/maintainers/chain-data-and-indexing.md) | 1,500 |
-| [Kupo](https://github.com/CardanoSolutions/kupo) | [Chain data and indexing](bounty-types/maintainers/chain-data-and-indexing.md) | 1,500 |
-| [Ogmios](https://github.com/CardanoSolutions/ogmios) | [Chain data and indexing](bounty-types/maintainers/chain-data-and-indexing.md) | 1,500 |
-| [Koios](https://github.com/cardano-community/koios-artifacts) | [Chain data and indexing](bounty-types/maintainers/chain-data-and-indexing.md) | 1,500 |
-| [Cardanoscan API](https://github.com/StricaHQ/cardanoscan-python) | [Chain data and indexing](bounty-types/maintainers/chain-data-and-indexing.md) | 1,500 |
-| [Dolos](https://github.com/txpipe/dolos) | [Chain data and indexing](bounty-types/maintainers/chain-data-and-indexing.md) | 1,500 |
-| Docs Drift | [Docs Drift](bounty-types/open/docs-drift.md) | 3,000 |
-| Protocol Parameter Alert | [Protocol Parameter Alert](bounty-types/open/protocol-parameter-alert.md) | 3,000 |
-| **Phase budget** | **13 project proposals and 2 shared proposals** | **25,000** |
+| [Kupo](https://github.com/CardanoSolutions/kupo) | [Chain data and indexing](bounty-types/maintainers/chain-data-and-indexing.md) | 1,250 |
+| [Ogmios](https://github.com/CardanoSolutions/ogmios) | [Chain data and indexing](bounty-types/maintainers/chain-data-and-indexing.md) | 1,250 |
 
-Project proposals total **US$19,000** and shared proposals total **US$6,000**. The US$1,250 project estimate assumes an existing fixture. US$1,500 covers a new fixture or an extra runtime check. US$1,750 includes downstream compatibility verification. Each proposed amount is subject to scope and funding approval. Dolos remains conditional on confirming the startup and query scope with its maintainers.
+US$1,250 covers a version-pinned workflow using an existing fixture. Kupo and Ogmios use this scope in Phase 1. US$1,500 covers an added fixture or runtime check. US$1,750 includes downstream compatibility verification.
 
 ## Phase 2 proposed allocation
 
-For each project, use the follow-up guidance in the linked brief. Agree one change to test and a result the reviewer can reproduce. For projects joining in Phase 2, pin an existing upstream baseline.
+### Open work · US$9,000
 
-| Project or shared proposal | Bounty type | Proposed USD |
+| Bounty | Proposed USD |
+| --- | ---: |
+| [Transaction encoding and inspection evaluation](bounty-types/open/evaluation-frameworks.md#transaction-encoding-and-inspection) | 3,000 |
+| [Chain data and indexing evaluation](bounty-types/open/evaluation-frameworks.md#chain-data-and-indexing) | 3,000 |
+| [Local devnet evaluation](bounty-types/open/evaluation-frameworks.md#local-devnets) | 3,000 |
+
+### Maintainer work · US$10,000
+
+Extend a verified baseline with one reproducible compatibility, regression or failure case. A project entering in Phase 2 can start from an existing public workflow. Confirm a distinct gap for each scope.
+
+| Project | Proposed check | Proposed USD |
 | --- | --- | ---: |
-| [Aiken](https://github.com/aiken-lang/aiken) | [Validator tooling](bounty-types/maintainers/validator-tooling.md) | 1,750 |
-| [OpShin](https://github.com/OpShin/opshin) | [Validator tooling](bounty-types/maintainers/validator-tooling.md) | 1,500 |
-| [Scalus](https://scalus.org/docs/get-started/ai-assisted-development) | [Validator tooling](bounty-types/maintainers/validator-tooling.md) | 1,500 |
-| [Evolution SDK](https://github.com/IntersectMBO/evolution-sdk) | [Transaction and wallet SDKs](bounty-types/maintainers/transaction-and-wallet-sdks.md) | 1,500 |
-| [UTxOS](https://github.com/utxos-dev/utxos-sdk) | [Transaction and wallet SDKs](bounty-types/maintainers/transaction-and-wallet-sdks.md) | 1,500 |
-| [Pallas](https://github.com/txpipe/pallas) | [Transaction encoding and inspection](bounty-types/maintainers/transaction-encoding-and-inspection.md) | 1,250 |
-| [cardano-hw-cli](https://github.com/vacuumlabs/cardano-hw-cli) | [Transaction encoding and inspection](bounty-types/maintainers/transaction-encoding-and-inspection.md) | 1,250 |
-| [Yaci Store](https://github.com/bloxbean/yaci-store) | [Chain data and indexing](bounty-types/maintainers/chain-data-and-indexing.md) | 1,500 |
-| [Kupo](https://github.com/CardanoSolutions/kupo) | [Chain data and indexing](bounty-types/maintainers/chain-data-and-indexing.md) | 1,500 |
-| [Ogmios](https://github.com/CardanoSolutions/ogmios) | [Chain data and indexing](bounty-types/maintainers/chain-data-and-indexing.md) | 1,500 |
-| [Koios](https://github.com/cardano-community/koios-artifacts) | [Chain data and indexing](bounty-types/maintainers/chain-data-and-indexing.md) | 1,500 |
-| [Cardanoscan API](https://github.com/StricaHQ/cardanoscan-python) | [Chain data and indexing](bounty-types/maintainers/chain-data-and-indexing.md) | 1,500 |
-| [Dingo](https://github.com/blinklabs-io/dingo) | [Local devnets](bounty-types/maintainers/local-devnets.md) | 1,500 |
-| Issue Triage | [Issue Triage](bounty-types/open/issue-triage.md) | 2,000 |
-| Shared Workflow Check | [Shared Workflow Check](bounty-types/open/shared-workflow-check.md) | 2,000 |
-| **Proposed subtotal** | **13 project proposals and 2 shared proposals** | **23,250** |
-| Unassigned | [Tx3 or Cardano Multiplatform Lib](#replacement-candidates) | 1,750 |
-| **Phase budget** | | **25,000** |
+| [Evolution SDK](https://github.com/IntersectMBO/evolution-sdk) | [SDK brief](bounty-types/maintainers/transaction-and-wallet-sdks.md) · Verify an agreed provider or wallet failure path. | 1,500 |
+| [Pallas](https://github.com/txpipe/pallas) | [Encoding brief](bounty-types/maintainers/transaction-encoding-and-inspection.md) · Verify transaction traversal with an existing block fixture. | 1,250 |
+| [cardano-hw-cli](https://github.com/vacuumlabs/cardano-hw-cli) | [Encoding brief](bounty-types/maintainers/transaction-encoding-and-inspection.md) · Verify an offline validation outcome using an existing unsigned fixture. | 1,250 |
+| [Yaci Store](https://github.com/bloxbean/yaci-store) | [Indexing brief](bounty-types/maintainers/chain-data-and-indexing.md) · Check query results after a controlled rollback or indexing interruption. | 1,500 |
+| [Kupo](https://github.com/CardanoSolutions/kupo) | [Indexing brief](bounty-types/maintainers/chain-data-and-indexing.md) · Check record recovery after a rollback or reconnect. | 1,500 |
+| [Ogmios](https://github.com/CardanoSolutions/ogmios) | [Indexing brief](bounty-types/maintainers/chain-data-and-indexing.md) · Check the RPC response after a controlled reconnect or supported version change. | 1,500 |
+| [Dolos](https://github.com/txpipe/dolos) | [Indexing brief](bounty-types/maintainers/chain-data-and-indexing.md) · Verify startup and one read query with an agreed fixture. | 1,500 |
 
-Phase 2 proposes **US$19,250** for project work and **US$4,000** for shared work. The **US$50,000** budget across Phases 1 and 2 includes **US$48,250** in proposals and **US$1,750** unassigned. Dingo remains conditional on scope validation and a separate selection decision. Shared Workflow Check is an optional proposal within the Phase 2 total. Each amount is subject to scope and funding approval.
+Dolos is conditional on maintainers confirming scope and capacity. Coordinate it with Pallas so each award has distinct evidence.
 
 ## Phase 3 autonomous maintenance
 
-For a maintainer bounty, demonstrate a routine that detects an agreed change, runs the harness checks, and prepares and verifies a proposed update for review. For example, a compiler release can trigger a validator fixture run and a draft update to the version pin or Cardano Dev Skills guidance.
+Reserve **US$6,000 for up to four maintainer awards of US$1,500 each**. Select projects with a working baseline, a reproducible category check, and a maintainer ready to own the automation. An existing harness can establish the baseline.
 
-Use the [shared Phase 3 checks](bounty-types/README.md#phase-3--demonstrate-autonomous-maintenance) and the demonstration in the relevant maintainer brief. Phase 3 scopes require separate funding approval.
+Demonstrate one routine from an agreed release, dependency change, or other upstream trigger through a verified proposed update. The routine detects the stale guidance, pin or fixture, runs the checks, and presents the evidence and proposed change for review. Use the [shared Phase 3 checks](bounty-types/README.md#phase-3--demonstrate-autonomous-maintenance) and the examples in the relevant maintainer brief. Assign rewards after the baseline and scope are confirmed.
 
-## Replacement candidates
+## Alternate scopes
 
-Scope the candidates below against the available phase budget. Confirm a distinct gap, maintainer capacity, a reviewer and funding approval before assigning funds.
+Review eligible teams with recorded replies first, then use the scoring matrix within the relevant category. Confirm an active project and a distinct scope. Projects maintained directly by Input Output are excluded.
 
-| Phase | Candidate | Bounty type | Suggested USD | Scoping priority |
-| --- | --- | --- | ---: | --- |
-| 2 | [Tx3](https://github.com/tx3-lang/tx3) | [Transaction and wallet SDKs](bounty-types/maintainers/transaction-and-wallet-sdks.md) | 1,250–1,500 | Scope first for transaction building. Check one compatibility change and use the higher estimate if a new fixture or runtime check is needed. |
-| 2 | [Cardano Multiplatform Lib](https://github.com/dcSpark/cardano-multiplatform-lib) | [Transaction encoding and inspection](bounty-types/maintainers/transaction-encoding-and-inspection.md) | 1,500 | Alternative for the same opening. Confirm a Rust/JS serialization gap with a scope distinct from Pallas and CQuisitor. |
-| 1 or 2 | [Aiken Design Patterns](https://github.com/Anastasia-Labs/aiken-design-patterns) | [Validator tooling](bounty-types/maintainers/validator-tooling.md) | 1,250–1,500 | Validator fallback if OpShin's scope cannot be confirmed. Check that the proposed work is distinct from existing Aiken work. |
+| Candidate | Scope to validate |
+| --- | --- |
+| [Koios](https://github.com/cardano-community/koios-artifacts) | Versioned query or compatibility check under the [indexing brief](bounty-types/maintainers/chain-data-and-indexing.md). |
+| [Cardanoscan Python SDK](https://github.com/StricaHQ/cardanoscan-python) | Confirm current SDK maintenance and a distinct query workflow under the [indexing brief](bounty-types/maintainers/chain-data-and-indexing.md). |
+| [Tx3](https://github.com/tx3-lang/tx3) | Confirm a transaction-building compatibility case under the [SDK brief](bounty-types/maintainers/transaction-and-wallet-sdks.md). |
+| [Cardano Multiplatform Lib](https://github.com/dcSpark/cardano-multiplatform-lib) | Confirm a serialization gap under the [encoding brief](bounty-types/maintainers/transaction-encoding-and-inspection.md). |
+| [Dingo](https://github.com/blinklabs-io/dingo) | Confirm a lifecycle or configuration case under the [local devnets brief](bounty-types/maintainers/local-devnets.md). |
+| [Aiken Design Patterns](https://github.com/Anastasia-Labs/aiken-design-patterns) | Confirm a distinct workflow under the [validator brief](bounty-types/maintainers/validator-tooling.md). |
 
-Choose one Phase 2 option and retain any unused balance. When scoping with TxPipe, keep Dolos focused on startup and querying and Pallas on transaction decoding.
+Alternate scopes use available maintainer allocations after review. Issue Triage and Shared Workflow Check remain [open brief ideas](bounty-types/README.md#future-open-bounty-ideas).
 
 ## From proposal to issue
 
-1. Confirm eligibility and a current gap. Use the scoring matrix to order eligible candidates and give priority to teams that have responded. Check that the proposed work is distinct from existing work or funded scopes.
-2. Use the linked bounty type to agree the upstream issue, version, fixture, command and expected result. Record the problem, checks and definition of done. Get upstream maintainer confirmation and agree who will review the result independently.
-3. Track each approved scope using the [Bounty issue template](.github/ISSUE_TEMPLATE/bounty.yml) and link the upstream issue that will host the bounty. Use the agreed checks to record delivery evidence.
+1. For open evaluations, agree the shared host, reviewer and category scope. Contributors can use public releases and fixtures regardless of whether the demonstration projects take a maintainer bounty.
+2. For maintainer work, agree an unmet task, upstream issue, version, fixture and expected result with the responsible maintainer. Confirm eligibility and review any shortlist or participation exceptions before approving the scope.
+3. Track the approved scope with the [bounty issue template](.github/ISSUE_TEMPLATE/bounty.yml). Record funding approval, the reproducible check and the independent review.

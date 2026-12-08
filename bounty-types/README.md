@@ -1,10 +1,10 @@
 # Bounty type guide
 
-The [Phase 1](../BOUNTY-PROPOSAL.md#phase-1-proposed-allocation) and [Phase 2](../BOUNTY-PROPOSAL.md#phase-2-proposed-allocation) allocations map projects to these briefs. [Phase 3](../BOUNTY-PROPOSAL.md#phase-3-autonomous-maintenance) proposes autonomous maintenance for maintainer bounties.
+The [Phase 1](../BOUNTY-PROPOSAL.md#phase-1-proposed-allocation) and [Phase 2](../BOUNTY-PROPOSAL.md#phase-2-proposed-allocation) allocations map projects to these briefs. [Phase 3](../BOUNTY-PROPOSAL.md#phase-3-autonomous-maintenance) allocates follow-on awards for autonomous maintenance.
 
 ## Maintainer bounties
 
-Scope these bounties with the responsible tool maintainer. [Browse Maintainer briefs](maintainers/).
+Agree one developer task and its repeatable check with the responsible tool maintainer. [Browse Maintainer briefs](maintainers/).
 
 The project’s [Cardano Dev Skills](https://github.com/cardano-foundation/cardano-dev-skills) entry point leads to setup, supported versions, references and task guidance. Link the upstream example, fixture and executable check. Give reviewers the command and expected result for a clean-checkout run.
 
@@ -23,7 +23,7 @@ The project’s [Cardano Dev Skills](https://github.com/cardano-foundation/carda
 
 ### Phase 3 · Demonstrate autonomous maintenance
 
-Demonstrate one maintenance routine that runs from an agreed trigger through a reviewable harness update. Use a release, dependency change, or another upstream event and show how a reviewer can replay it.
+The [Phase 3 proposal](../BOUNTY-PROPOSAL.md#phase-3-autonomous-maintenance) reserves up to four maintainer awards. Demonstrate one maintenance routine that runs from an agreed trigger through a reviewable harness update. Use a release, dependency change, or another upstream event and show how a reviewer can replay it.
 
 - [ ] Replay a controlled change that makes a version pin, instruction, example, or fixture stale.
 - [ ] Show the routine detect the change, run the relevant checks, draft an update, and verify it without manual steps after the trigger.
@@ -38,6 +38,14 @@ To propose a scope, identify where the workflow would live, what triggers it, wh
 ### [Docs Drift](open/docs-drift.md)
 
 ### [Protocol Parameter Alert](open/protocol-parameter-alert.md)
+
+### [Evaluation frameworks](open/evaluation-frameworks.md)
+
+Each of the five categories has an open bounty for reusable checks against public tools. The shared host reviews the work.
+
+## Future open bounty ideas
+
+These briefs are available for future scoping.
 
 ### [Issue Triage](open/issue-triage.md)
 

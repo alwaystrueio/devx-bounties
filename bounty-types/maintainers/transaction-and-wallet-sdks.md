@@ -30,6 +30,6 @@ Use the [Bounty issue template](../../.github/ISSUE_TEMPLATE/bounty.yml).
 | Definition of done | Link the Cardano Dev Skills change, upstream check, and review evidence. |
 | Size | Reflect any new fixture, runtime, or downstream check in scope. |
 | Impact | Name who needs the harness and what it unblocks. |
-| Proposed reward | Use the [phase allocation](../../BOUNTY-PROPOSAL.md) or agree separate funding for Phase 3. |
+| Proposed reward | Use the [phase allocation](../../BOUNTY-PROPOSAL.md). Assign Phase 3 awards from the [maintenance envelope](../../BOUNTY-PROPOSAL.md#phase-3-autonomous-maintenance). |
 | Proposed duration | Follow the form’s five-day minimum and allow time for review. |
 | Readiness | Complete the readiness checks in the issue form. |
