@@ -2,7 +2,7 @@
 
 Draft for maintainer and contributor review · 9 December 2026
 
-Open contributors build reusable evaluation and monitoring workflows. Maintainers choose a developer task and build or improve their project’s harness in Cardano Dev Skills. The [bounty type guide](bounty-types/README.md) describes the shared deliverables and review checks.
+Five open bounties fund [evaluation frameworks for AI project maintenance](bounty-types/open/evaluation-frameworks.md). Each measures whether a coding agent can repair a project, learn from a failed check, and apply that improvement to a second project in the same domain. Open contributors can also build Docs Drift and Protocol Parameter Alert. Maintainers choose a developer task and build or improve their project’s harness in Cardano Dev Skills. See the [bounty type guide](bounty-types/README.md).
 
 ## Proposed budget
 

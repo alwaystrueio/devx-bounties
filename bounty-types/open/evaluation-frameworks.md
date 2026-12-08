@@ -1,35 +1,48 @@
-# Evaluation frameworks
+# Evaluation frameworks for AI project maintenance
 
-Each category is a separate **US$3,000 open bounty**. Build a reusable evaluation for a developer task in two public tools from that category. A contributor can propose the tools, versions, fixtures and implementation.
+Each category below is a separate **US$3,000 open bounty**. Build a framework that lets a coding agent practise a real maintenance task, see where its patch failed, improve its working instructions or tools, and try again. A maintainer should be able to point the same framework at another project in the category and judge the agent’s patch against that project’s expected behaviour.
 
-## Scope and review
+## What to build
 
-- Agree a shared host repository and reviewer using the [bounty issue template](../../.github/ISSUE_TEMPLATE/bounty.yml). Obtain maintainer confirmation from the host that will accept and review the contribution.
-- Use public releases, guidance and fixtures from the demonstration tools. Run through the shared host without relying on a contribution, account or commitment from the teams whose tools are evaluated.
-- Agree one runner interface and result format across all categories. Each award adds its category checks and tool configurations. Share setup, result reporting and reusable fixtures where appropriate.
-- Pin the versions and give a reviewer one documented command. Record the task attempted, expected and actual result, and any setup blocker. Show the same category check on two tools and include one controlled failure that the reviewer can replay.
-- If a chosen tool is blocked, record the blocker and use an alternate public tool to complete the two demonstrations. Use a clean checkout and test inputs for a reproducible review.
+- **A maintenance task and a grader.** Give the agent a project checkout or runnable example, a maintenance request and the project’s public guidance. Pin the target release. Write executable checks for the requested change and for behaviour the patch must preserve. Score the patch by the number of checks passed out of the fixed total. Report each result with expected and observed behaviour so the agent can act on a failure. Flag setup blockers separately.
+- **Two project configurations.** Use the shared runner interface and report format across categories. Put each project’s version, setup command, fixtures and test commands in its own configuration. Document how a maintainer can add a third project using that configuration and the same category checks.
+- **A repeatable agent run.** Supply the task prompt, agent and model settings, allowed tools, and starting revision. The agent works in a disposable checkout and produces a diff for human review. Keep the grader and its expected results outside the files the agent can edit.
 
-## Validator tooling
+## Demonstrate one improvement cycle
 
-Compile and evaluate a pinned validator example. Check that the expected input passes and that a rejected input gives the expected result or diagnostic.
+1. **Measure the baseline.** Run the agent in fresh checkouts of both projects using its starting instructions. Save its proposed patches and scores. Use a controlled maintenance case on the first project that exposes a specific failure. Reserve the second project’s result until the final comparison.
+2. **Let the agent learn from the failure.** Give it the first project’s diagnostic. Have it record a reusable change to its working instructions, debugging procedure or tooling. Save that change separately from the project patch so another agent session can use it.
+3. **Test the improvement.** Start fresh sessions from the same project revisions with the revised instructions or tooling. Keep the maintenance requests, model settings and grader fixed. Show that the first failure is resolved, that earlier passing checks still pass, and that the revised agent can complete the same kind of maintenance on the second project using its own fixtures.
+4. **Make the result reviewable.** Report baseline and follow-up scores side by side for each project. Include the diffs and per-check diagnostics. Give the reviewer one command to re-score the saved patches from a clean checkout and instructions to run a fresh agent attempt.
 
-## Transaction and wallet SDKs
+## Category tasks
 
-Build a test ADA payment with a mocked provider or wallet. Check the recipient, lovelace amount and outcome of the SDK step.
+Choose one maintenance task per award. The examples below show what the agent changes and what the grader can observe. Contributors can propose equivalent tasks that fit both demonstration projects.
 
-## Transaction encoding and inspection
+### Validator tooling
 
-Decode a known transaction and compare agreed fields with expected values. Verify the diagnostic for one invalid or unsupported input.
+Give the agent a validator example that stops compiling after a compiler or standard library update. Ask it to migrate the example to the target release while preserving the spending rule. Compile the patch and evaluate both an allowed spend and a spend the validator must reject.
 
-## Chain data and indexing
+### Transaction and wallet SDKs
 
-Query a known transaction or UTxO using pinned data. Check the returned record and the result for a missing record.
+Give the agent a payment example that works with one input but fails when the wallet needs two. Ask it to repair the transaction builder. With a mocked wallet and fixed UTxOs, inspect the built transaction for the intended recipient and amount, balanced inputs and outputs including the fee, and change returned to the wallet. Replay the original single-input payment as a regression check.
 
-## Local devnets
+### Transaction encoding and inspection
 
-Start a version-pinned devnet, verify readiness and submit a test transaction. Check that it appears through the documented query path.
+Give the agent a transaction inspector whose decoder mishandles a field in a newer transaction fixture. Ask it to update the inspector. Check the decoded field against a known value, replay an older valid transaction, and verify that malformed bytes still produce the expected diagnostic.
+
+### Chain data and indexing
+
+Give the agent a chain-data consumer that keeps a stale UTxO after a rollback. Ask it to repair the consumer. Replay a saved chain segment and rollback, then query it. The rolled-back output must disappear and an unaffected output must still be returned.
+
+### Local devnets
+
+Give the agent a devnet startup recipe that uses a configuration option renamed in the target release. Ask it to update the recipe. Start a clean local network with the patch, check readiness, submit a fixture transaction and verify that the transaction is queryable.
 
 ## Definition of done
 
-Link the accepted change at the shared host, the two tool configurations, the commands and expected outputs, and the reviewer’s replay record. The result format must distinguish a passed check, a failed assertion and a setup blocker.
+Agree the category, projects and independent reviewer with the shared host’s maintainer in the [bounty issue template](../../.github/ISSUE_TEMPLATE/bounty.yml). Public releases and fixtures are sufficient for the demonstration. If a tool is blocked, record the reason and use another project in the category. The demonstration projects can participate through their public artifacts alone.
+
+- [ ] The shared host accepts the runner contribution, category checks, two project configurations and instructions for adding a project.
+- [ ] The tracking issue links the baseline, the agent’s reusable improvement, and the scored patches for both projects.
+- [ ] An independent reviewer replays the saved patches and confirms the reported improvement, regression checks and second-project result.
