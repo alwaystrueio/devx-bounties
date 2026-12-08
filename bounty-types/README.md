@@ -1,6 +1,6 @@
 # Bounty type guide
 
-The [Phase 1](../BOUNTY-PROPOSAL.md#phase-1-proposed-allocation) and [Phase 2](../BOUNTY-PROPOSAL.md#phase-2-proposed-allocation) allocations map projects to these briefs. [Phase 3](../BOUNTY-PROPOSAL.md#phase-3-autonomous-maintenance) allocates follow-on awards for autonomous maintenance.
+The [Phase 1](../BOUNTY-PROPOSAL.md#phase-1-proposed-allocation) and [Phase 2](../BOUNTY-PROPOSAL.md#phase-2-proposed-allocation) allocations map projects to these briefs.
 
 ## Maintainer bounties
 
@@ -9,7 +9,7 @@ Agree one developer task and its repeatable check with the responsible tool main
 The project’s [Cardano Dev Skills](https://github.com/cardano-foundation/cardano-dev-skills) entry point leads to setup, supported versions, references and task guidance. Link the upstream example, fixture and executable check. Give reviewers the command and expected result for a clean-checkout run.
 
 - **Phase 1** demonstrates the harness with one task. Give two different coding agents the same entry URL and prompt in fresh sessions. Record whether each found the guidance, ran the example and needed help.
-- **Phase 2** extends the harness for one changed input, version, runtime or service condition. Start from the published harness or a pinned baseline. Update the guidance and assert the expected result or diagnostic.
+- **Phase 2** extends or maintains a working harness. For compatibility or regression work, change one input, version, runtime or service condition and assert the expected result or diagnostic. For an autonomous maintenance award, use the checks below.
 
 ### [Validator tooling](maintainers/validator-tooling.md)
 
@@ -21,9 +21,9 @@ The project’s [Cardano Dev Skills](https://github.com/cardano-foundation/carda
 
 ### [Local devnets](maintainers/local-devnets.md)
 
-### Phase 3 · Demonstrate autonomous maintenance
+### Autonomous maintenance
 
-The [Phase 3 proposal](../BOUNTY-PROPOSAL.md#phase-3-autonomous-maintenance) reserves up to four maintainer awards. Demonstrate one maintenance routine that runs from an agreed trigger through a reviewable harness update. Use a release, dependency change, or another upstream event and show how a reviewer can replay it.
+The [Phase 2 maintenance allocation](../BOUNTY-PROPOSAL.md#autonomous-maintenance) reserves up to four maintainer awards. Demonstrate one maintenance routine that runs from an agreed trigger through a reviewable harness update. Use a release, dependency change, or another upstream event and show how a reviewer can replay it.
 
 - [ ] Replay a controlled change that makes a version pin, instruction, example, or fixture stale.
 - [ ] Show the routine detect the change, run the relevant checks, draft an update, and verify it without manual steps after the trigger.

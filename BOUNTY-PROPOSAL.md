@@ -9,11 +9,10 @@ Open contributors build reusable evaluation and monitoring workflows. Maintainer
 | Phase | Open work (USD) | Maintainer work (USD) | Total (USD) |
 | --- | ---: | ---: | ---: |
 | [Phase 1](#phase-1-proposed-allocation) | 11,000 | 14,000 | 25,000 |
-| [Phase 2](#phase-2-proposed-allocation) | 9,000 | 10,000 | 19,000 |
-| [Phase 3](#phase-3-autonomous-maintenance) | 0 | 6,000 | 6,000 |
+| [Phase 2](#phase-2-proposed-allocation) | 9,000 | 16,000 | 25,000 |
 | **Total** | **20,000** | **30,000** | **50,000** |
 
-The first funding wave covers Phase 1. The second covers Phases 2 and 3. Amounts are proposed allocations. Confirm the scope, recipient, review route and funding before an award is posted.
+Amounts are proposed allocations. Confirm the scope, recipient, review route and funding before an award is posted.
 
 ## Phase 1 proposed allocation
 
@@ -55,7 +54,9 @@ US$1,250 covers a version-pinned workflow using an existing fixture. Kupo and Og
 | [Chain data and indexing evaluation](bounty-types/open/evaluation-frameworks.md#chain-data-and-indexing) | 3,000 |
 | [Local devnet evaluation](bounty-types/open/evaluation-frameworks.md#local-devnets) | 3,000 |
 
-### Maintainer work · US$10,000
+### Maintainer work · US$16,000
+
+#### Compatibility and regression · US$10,000
 
 Extend a verified baseline with one reproducible compatibility, regression or failure case. A project entering in Phase 2 can start from an existing public workflow. Confirm a distinct gap for each scope.
 
@@ -71,11 +72,11 @@ Extend a verified baseline with one reproducible compatibility, regression or fa
 
 Dolos is conditional on maintainers confirming scope and capacity. Coordinate it with Pallas so each award has distinct evidence.
 
-## Phase 3 autonomous maintenance
+#### Autonomous maintenance
 
 Reserve **US$6,000 for up to four maintainer awards of US$1,500 each**. Select projects with a working baseline, a reproducible category check, and a maintainer ready to own the automation. An existing harness can establish the baseline.
 
-Demonstrate one routine from an agreed release, dependency change, or other upstream trigger through a verified proposed update. The routine detects the stale guidance, pin or fixture, runs the checks, and presents the evidence and proposed change for review. Use the [shared Phase 3 checks](bounty-types/README.md#phase-3--demonstrate-autonomous-maintenance) and the examples in the relevant maintainer brief. Assign rewards after the baseline and scope are confirmed.
+Demonstrate one routine from an agreed release, dependency change, or other upstream trigger through a verified proposed update. The routine detects the stale guidance, pin or fixture, runs the checks, and presents the evidence and proposed change for review. Use the [shared autonomous maintenance checks](bounty-types/README.md#autonomous-maintenance) and the examples in the relevant maintainer brief. Assign rewards after the baseline and scope are confirmed.
 
 ## Alternate scopes
 

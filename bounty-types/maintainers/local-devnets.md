@@ -8,13 +8,17 @@ Build or improve the project’s Cardano Dev Skills harness for running a local 
 
 - [ ] Start a pinned devnet, check readiness, and run one test transaction. Verify it through the supported query path.
 
-### Phase 2 · Extend the harness
+### Phase 2 · Extend or maintain the harness
+
+Use the checks for the approved scope.
+
+#### Compatibility or regression
 
 - [ ] Change one lifecycle or configuration condition. Assert the devnet status or transaction outcome.
 
-### Phase 3 · Demonstrate autonomous maintenance
+#### Autonomous maintenance
 
-- [ ] On a node or image release, run startup, readiness, and transaction checks and prepare a verified update to the setup guidance or image pin. Follow the [shared Phase 3 checks](../README.md#phase-3--demonstrate-autonomous-maintenance).
+- [ ] On a node or image release, run startup, readiness, and transaction checks and prepare a verified update to the setup guidance or image pin. Follow the [shared autonomous maintenance checks](../README.md#autonomous-maintenance).
 
 ## Bounty issue fields
 
@@ -30,6 +34,6 @@ Use the [Bounty issue template](../../.github/ISSUE_TEMPLATE/bounty.yml).
 | Definition of done | Link the Cardano Dev Skills change, upstream check, and review evidence. |
 | Size | Reflect any new fixture, runtime, or downstream check in scope. |
 | Impact | Name who needs the harness and what it unblocks. |
-| Proposed reward | Use the [phase allocation](../../BOUNTY-PROPOSAL.md). Assign Phase 3 awards from the [maintenance envelope](../../BOUNTY-PROPOSAL.md#phase-3-autonomous-maintenance). |
+| Proposed reward | Use the [phase allocation](../../BOUNTY-PROPOSAL.md). Autonomous maintenance awards use the [Phase 2 maintenance allocation](../../BOUNTY-PROPOSAL.md#autonomous-maintenance). |
 | Proposed duration | Follow the form’s five-day minimum and allow time for review. |
 | Readiness | Complete the readiness checks in the issue form. |
