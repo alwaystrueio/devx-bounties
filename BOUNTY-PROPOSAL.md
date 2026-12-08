@@ -22,8 +22,8 @@ Amounts are proposed allocations. Confirm the scope, recipient, review route and
 | --- | ---: |
 | [Docs Drift](bounty-types/open/docs-drift.md) | 2,500 |
 | [Protocol Parameter Alert](bounty-types/open/protocol-parameter-alert.md) | 2,500 |
-| [Validator tooling evaluation](bounty-types/open/evaluation-frameworks.md#validator-tooling) | 3,000 |
-| [Transaction and wallet SDK evaluation](bounty-types/open/evaluation-frameworks.md#transaction-and-wallet-sdks) | 3,000 |
+| [Validator tooling evaluation](bounty-types/open/validator-tooling-evaluation.md) | 3,000 |
+| [Transaction and wallet SDK evaluation](bounty-types/open/transaction-and-wallet-sdk-evaluation.md) | 3,000 |
 
 ### Maintainer work · US$14,000
 
@@ -50,9 +50,9 @@ US$1,250 covers a version-pinned workflow using an existing fixture. Kupo and Og
 
 | Bounty | Proposed USD |
 | --- | ---: |
-| [Transaction encoding and inspection evaluation](bounty-types/open/evaluation-frameworks.md#transaction-encoding-and-inspection) | 3,000 |
-| [Chain data and indexing evaluation](bounty-types/open/evaluation-frameworks.md#chain-data-and-indexing) | 3,000 |
-| [Local devnet evaluation](bounty-types/open/evaluation-frameworks.md#local-devnets) | 3,000 |
+| [Transaction encoding and inspection evaluation](bounty-types/open/transaction-encoding-and-inspection-evaluation.md) | 3,000 |
+| [Chain data and indexing evaluation](bounty-types/open/chain-data-and-indexing-evaluation.md) | 3,000 |
+| [Local devnet evaluation](bounty-types/open/local-devnet-evaluation.md) | 3,000 |
 
 ### Maintainer work · US$16,000
 
@@ -91,7 +91,7 @@ Review eligible teams with recorded replies first, then use the scoring matrix w
 | [Dingo](https://github.com/blinklabs-io/dingo) | Confirm a lifecycle or configuration case under the [local devnets brief](bounty-types/maintainers/local-devnets.md). |
 | [Aiken Design Patterns](https://github.com/Anastasia-Labs/aiken-design-patterns) | Confirm a distinct workflow under the [validator brief](bounty-types/maintainers/validator-tooling.md). |
 
-Alternate scopes use available maintainer allocations after review. Issue Triage and Shared Workflow Check remain [open brief ideas](bounty-types/README.md#future-open-bounty-ideas).
+Alternate scopes use available maintainer allocations after review.
 
 ## From proposal to issue
 

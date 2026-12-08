@@ -41,12 +41,4 @@ To propose a scope, identify where the workflow would live, what triggers it, wh
 
 ### [Evaluation frameworks](open/evaluation-frameworks.md)
 
-Each of the five US$3,000 bounties builds a way to measure how well a coding agent maintains projects in one domain. The contributor demonstrates the agent repairing a project, learning from a failed check, and applying the improved approach to a second project. A reviewer at the shared host can replay the scores. The brief gives a maintenance task for each category and asks contributors to document how another project can adopt the evaluation.
-
-## Future open bounty ideas
-
-These briefs are available for future scoping.
-
-### [Issue Triage](open/issue-triage.md)
-
-### [Shared Workflow Check](open/shared-workflow-check.md)
+Each of the five US$3,000 bounties builds a way to measure how well a coding agent maintains projects in one domain. The contributor demonstrates the agent repairing a project, learning from a failed check, and applying the improved approach to a second project. A reviewer at the shared host can replay the scores. Each category has its own [open bounty brief](open/README.md).

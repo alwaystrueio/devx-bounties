@@ -17,27 +17,27 @@ Each category below is a separate **US$3,000 open bounty**. Build a framework th
 
 ## Category tasks
 
-Choose one maintenance task per award. The examples below show what the agent changes and what the grader can observe. Contributors can propose equivalent tasks that fit both demonstration projects.
+Choose one maintenance task per award. Each brief gives a repair scenario and a way to grade it. Contributors can propose an equivalent task that fits both demonstration projects.
 
 ### Validator tooling
 
-Give the agent a validator example that stops compiling after a compiler or standard library update. Ask it to migrate the example to the target release while preserving the spending rule. Compile the patch and evaluate both an allowed spend and a spend the validator must reject.
+[Read the validator tooling evaluation brief](validator-tooling-evaluation.md).
 
 ### Transaction and wallet SDKs
 
-Give the agent a payment example that works with one input but fails when the wallet needs two. Ask it to repair the transaction builder. With a mocked wallet and fixed UTxOs, inspect the built transaction for the intended recipient and amount, balanced inputs and outputs including the fee, and change returned to the wallet. Replay the original single-input payment as a regression check.
+[Read the transaction and wallet SDK evaluation brief](transaction-and-wallet-sdk-evaluation.md).
 
 ### Transaction encoding and inspection
 
-Give the agent a transaction inspector whose decoder mishandles a field in a newer transaction fixture. Ask it to update the inspector. Check the decoded field against a known value, replay an older valid transaction, and verify that malformed bytes still produce the expected diagnostic.
+[Read the transaction encoding and inspection evaluation brief](transaction-encoding-and-inspection-evaluation.md).
 
 ### Chain data and indexing
 
-Give the agent a chain-data consumer that keeps a stale UTxO after a rollback. Ask it to repair the consumer. Replay a saved chain segment and rollback, then query it. The rolled-back output must disappear and an unaffected output must still be returned.
+[Read the chain data and indexing evaluation brief](chain-data-and-indexing-evaluation.md).
 
 ### Local devnets
 
-Give the agent a devnet startup recipe that uses a configuration option renamed in the target release. Ask it to update the recipe. Start a clean local network with the patch, check readiness, submit a fixture transaction and verify that the transaction is queryable.
+[Read the local devnet evaluation brief](local-devnet-evaluation.md).
 
 ## Definition of done
 
