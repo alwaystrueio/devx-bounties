@@ -108,5 +108,4 @@ body:
       options:
         - label: A maintainer has confirmed on the upstream issue
         - label: The upstream issue states the problem, acceptance criteria, and definition of done
-        - label: The GitHoney app is installed on the upstream repository
         - label: The spend is approved and recorded in the bounty register
