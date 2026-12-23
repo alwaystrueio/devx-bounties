@@ -1,0 +1,8 @@
+{
+  "max_block_size": 65536,
+  "max_tx_size": 16384,
+  "utxo_cost_per_byte": 34482,
+  "min_fee_a": 44,
+  "collateral_percentage": 150,
+  "unwatched_param": "old_value"
+}
