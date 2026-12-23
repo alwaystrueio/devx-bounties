@@ -1,0 +1,6 @@
+{
+    "name": "Lucid Evolution",
+    "sdk_type": "lucid",
+    "guide_url": "https://lucid.evolution.dev/tx-building",
+    "description": "TypeScript SDK for Cardano"
+}
