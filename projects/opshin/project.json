@@ -1,0 +1,5 @@
+{
+    "name": "opshin-validator",
+    "main_validator": "validators/spend.py",
+    "test_command": "opshin build spending validators/spend.py"
+}
