@@ -1,0 +1,6 @@
+{
+    "name": "MeshJS",
+    "sdk_type": "mesh",
+    "guide_url": "https://meshjs.dev/apis/transaction",
+    "description": "React/Node.js SDK for Cardano"
+}
