@@ -1,22 +1,28 @@
 # Local devnets
 
-Build or improve the project’s Cardano Dev Skills harness for running a local devnet. Use the [shared maintainer requirements](../README.md#maintainer-bounties).
+Build or improve the project’s developer workflow for running a local devnet. Use the [shared maintainer requirements](../README.md#maintainer-bounties).
 
 ## Acceptance criteria
 
-### Phase 1 · Demonstrate the harness
+### Phase 1 · Build from one URL
 
-- [ ] Start a pinned devnet, check readiness, and run one test transaction. Verify it through the supported query path.
+Example prompt
 
-### Phase 2 · Extend or maintain the harness
+> Use [URL], build a local test that starts the devnet, submits a test transaction and checks that it appears on the ledger.
 
-Use the checks for the approved scope.
+- [ ] Apply the [Phase 1 check](../README.md#phase-1) to the agreed task.
+- [ ] Start a pinned local network, check readiness, submit a test transaction and verify the resulting output.
 
-#### Compatibility or regression
+### Phase 2 · Repair after a change
 
-- [ ] Change one lifecycle or configuration condition. Assert the devnet status or transaction outcome.
+Example request
 
-#### Autonomous maintenance
+> Use [URL]. The node release changes a startup option. Update the devnet setup.
+
+- [ ] Apply the [Phase 2 check](../README.md#phase-2) to the approved scope.
+- [ ] Show the previous configuration fails. Recover clean startup, readiness and transaction confirmation under the changed version.
+
+#### Autonomous maintenance within Phase 2
 
 - [ ] On a node or image release, run startup, readiness, and transaction checks and prepare a verified update to the setup guidance or image pin. Follow the [shared autonomous maintenance checks](../README.md#autonomous-maintenance).
 
@@ -31,7 +37,7 @@ Use the [Bounty issue template](../../.github/ISSUE_TEMPLATE/bounty.yml).
 | Maintainer confirmation | Link the maintainer’s scope and review confirmation. |
 | Problem | Identify the gap in startup, readiness, or transaction lookup. |
 | Acceptance criteria | Use the matching phase above. Add the version, fixture, command, and expected result. |
-| Definition of done | Link the Cardano Dev Skills change, upstream check, and review evidence. |
+| Definition of done | Link [independent review evidence](../README.md#independent-review). Include both builds for Phase 1, the failed and repaired cases for Phase 2, and the event and verified PR for automation. |
 | Size | Reflect any new fixture, runtime, or downstream check in scope. |
 | Impact | Name who needs the harness and what it unblocks. |
 | Proposed reward | Use the [phase allocation](../../BOUNTY-PROPOSAL.md). Autonomous maintenance awards use the [Phase 2 maintenance allocation](../../BOUNTY-PROPOSAL.md#autonomous-maintenance). |

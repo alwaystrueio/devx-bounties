@@ -1,22 +1,28 @@
 # Chain data and indexing
 
-Build or improve the project’s Cardano Dev Skills harness for querying chain data. Use the [shared maintainer requirements](../README.md#maintainer-bounties).
+Build or improve the project’s developer workflow for querying chain data. Use the [shared maintainer requirements](../README.md#maintainer-bounties).
 
 ## Acceptance criteria
 
-### Phase 1 · Demonstrate the harness
+### Phase 1 · Build from one URL
 
-- [ ] Query a known address, transaction, or UTxO. Assert the expected records or fields against a deterministic fixture.
+Example prompt
 
-### Phase 2 · Extend or maintain the harness
+> Use [URL], build a script that lists the unspent outputs for the sample address.
 
-Use the checks for the approved scope.
+- [ ] Apply the [Phase 1 check](../README.md#phase-1) to the agreed task.
+- [ ] Query the known chain state and compare records and values with the fixture. For a query by output reference, use the agreed identifier in place of the address.
 
-#### Compatibility or regression
+### Phase 2 · Repair after a change
 
-- [ ] Repeat the query under one service or version change. Assert the response, recovery, or expected error.
+Example request
 
-#### Autonomous maintenance
+> Use [URL]. The chain rolled back after indexing. Update the consumer to recover correctly.
+
+- [ ] Apply the [Phase 2 check](../README.md#phase-2) to the approved scope.
+- [ ] Reproduce stale data. Verify that reverted outputs disappear and surviving outputs remain without duplicates. For reconnect or startup changes replay the original query after recovery.
+
+#### Autonomous maintenance within Phase 2
 
 - [ ] On an API or service release, rerun the query fixture and prepare a verified update to the example, response guidance, or version pin. Follow the [shared autonomous maintenance checks](../README.md#autonomous-maintenance).
 
@@ -31,7 +37,7 @@ Use the [Bounty issue template](../../.github/ISSUE_TEMPLATE/bounty.yml).
 | Maintainer confirmation | Link the maintainer’s scope and review confirmation. |
 | Problem | Identify where developers get stuck choosing the query interface or verifying the response. |
 | Acceptance criteria | Use the matching phase above. Add the version, fixture, command, and expected result. |
-| Definition of done | Link the Cardano Dev Skills change, upstream check, and review evidence. |
+| Definition of done | Link [independent review evidence](../README.md#independent-review). Include both builds for Phase 1, the failed and repaired cases for Phase 2, and the event and verified PR for automation. |
 | Size | Reflect any new fixture, runtime, or downstream check in scope. |
 | Impact | Name who needs the harness and what it unblocks. |
 | Proposed reward | Use the [phase allocation](../../BOUNTY-PROPOSAL.md). Autonomous maintenance awards use the [Phase 2 maintenance allocation](../../BOUNTY-PROPOSAL.md#autonomous-maintenance). |

@@ -11,4 +11,4 @@
 | [Local devnet evaluation](local-devnet-evaluation.md) | 2 | 3,000 |
 | **Total** | | **20,000** |
 
-The five evaluation bounties share a runner and scoring method. Each contributor demonstrates an agent learning from a failed repair on one project and applying its improved approach on a second. [Shared evaluation requirements](evaluation-frameworks.md)
+The five evaluation bounties share a runner and scoring method. Each covers both building from a URL and repairing a controlled failure, regardless of funding phase. Each contributor demonstrates an agent learning from a failed repair on one project and applying its improved approach on a second. [Shared evaluation requirements](evaluation-frameworks.md)

@@ -4,6 +4,10 @@
 
 Update a transaction inspector that misreads a field in a newer transaction format. Use two projects with public decoders.
 
+## Build check
+
+Decode a reference transaction and compare the recipient and amount. Repeat with a second fixture. Verify round-trip semantics when encoding is supported.
+
 ## Example maintenance task
 
 Give the agent a transaction inspector and a pinned transaction fixture whose expected decoded field is known. Supply an older valid transaction and a malformed input as regression cases.

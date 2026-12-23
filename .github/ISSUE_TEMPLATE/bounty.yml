@@ -53,7 +53,7 @@ body:
     id: acceptance-criteria
     attributes:
       label: Acceptance criteria
-      description: The specific, checkable conditions the work must meet.
+      description: State the expected behaviour and how to check it. For builds include the URL and task. For repairs include the controlled change, expected failure and unaffected checks. For automation identify the trigger.
       placeholder: |
         - [ ] ...
         - [ ] ...
@@ -64,7 +64,7 @@ body:
     id: definition-of-done
     attributes:
       label: Definition of done
-      description: What must be true for the pull request to be merged, including tests and documentation.
+      description: Give the replay command and independent review steps. Link the generated work and results, including the baseline and repaired case where applicable. State the upstream review requirements.
     validations:
       required: true
 

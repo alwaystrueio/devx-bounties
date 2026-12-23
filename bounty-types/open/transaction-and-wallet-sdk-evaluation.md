@@ -4,6 +4,10 @@
 
 Repair a payment builder that fails when a wallet needs two inputs. Demonstrate the same maintenance task on two SDKs.
 
+## Build check
+
+Construct a test payment and inspect its recipient, amount, balance and change. Vary the amount. For full script builders, the [escrow example](../maintainers/transaction-and-wallet-sdks.md#escrow-example) covers ledger and script validation across an approval change.
+
 ## Example maintenance task
 
 Give the agent a payment example, a mocked wallet and fixed UTxOs. The single-input case works. In the second case neither input alone covers the payment and fee.

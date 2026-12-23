@@ -4,6 +4,10 @@
 
 Repair a devnet startup recipe after a configuration option changes in a pinned target release. Demonstrate the repair on two local devnet projects.
 
+## Build check
+
+Start a pinned local network, verify readiness, submit a test transaction and query its output. Vary the payment amount.
+
 ## Example maintenance task
 
 Give the agent a startup recipe that uses the old option, the target release and the project’s public configuration reference.

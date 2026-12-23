@@ -1,6 +1,12 @@
 # Evaluation frameworks for AI project maintenance
 
-Each category below is a separate **US$3,000 open bounty**. Build a framework that lets a coding agent practise a real maintenance task, see where its patch failed, improve its working instructions or tools, and try again. A maintainer should be able to point the same framework at another project in the category and judge the agent’s patch against that project’s expected behaviour.
+Each category is a separate **US$3,000 open bounty**. Supply reusable checks for both [building from a URL and repairing a controlled failure](../README.md#maintainer-bounties). The allocation phase sets the funding schedule. Both checks belong in every suite.
+
+## Shared category tests
+
+- **Build.** Given only the public entry URL and task, run the generated implementation against known inputs. Vary one in-scope input to expose hardcoded answers. Support independent replay of both fresh builds.
+- **Repair.** Pin a passing implementation, introduce one controlled change and demonstrate the intended failure on unmodified code. Grade the patch against the new requirement and the unaffected behaviour. Keep expected results fixed across attempts.
+- **Portability.** Apply the same behavioural assertions to two projects with different setup and fixture configurations. Preserve each tool’s supported boundary. Compare outcomes and diagnostics, allowing different valid implementations.
 
 ## What to build
 
@@ -43,6 +49,7 @@ Choose one maintenance task per award. Each brief gives a repair scenario and a 
 
 Agree the category, projects and independent reviewer with the shared host’s maintainer in the [bounty issue template](../../.github/ISSUE_TEMPLATE/bounty.yml). Public releases and fixtures are sufficient for the demonstration. If a tool is blocked, record the reason and use another project in the category. The demonstration projects can participate through their public artifacts alone.
 
+- [ ] The reviewer replays the build checks and the passing baseline, controlled failure and repaired result on the two configured projects.
 - [ ] The shared host accepts the runner contribution, category checks, two project configurations and instructions for adding a project.
 - [ ] The tracking issue links the baseline, the agent’s reusable improvement, and the scored patches for both projects.
 - [ ] An independent reviewer replays the saved patches and confirms the reported improvement, regression checks and second-project result.

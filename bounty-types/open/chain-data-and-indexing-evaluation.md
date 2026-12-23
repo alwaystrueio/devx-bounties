@@ -4,6 +4,10 @@
 
 Repair a chain-data consumer that returns a stale UTxO after a rollback. Use a saved chain segment so a reviewer can reproduce the state change.
 
+## Build check
+
+Query a known chain state and compare the output set and values with the saved fixture. Vary the address or chain point.
+
 ## Example maintenance task
 
 Give the agent a consumer, a chain segment that introduces an output, and a rollback that removes that output. Include an unaffected output that should remain queryable.

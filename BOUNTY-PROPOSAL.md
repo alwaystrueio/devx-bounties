@@ -1,8 +1,10 @@
 # Cardano DevX bounty proposal
 
-Draft for maintainer and contributor review · 9 December 2026
+Draft for maintainer and contributor review · 23 December 2026
 
-Five open bounties fund [evaluation frameworks for AI project maintenance](bounty-types/open/evaluation-frameworks.md). Each measures whether a coding agent can repair a project, learn from a failed check, and apply that improvement to a second project in the same domain. Open contributors can also build Docs Drift and Protocol Parameter Alert. Maintainers choose a developer task and build or improve their project’s harness in Cardano Dev Skills. See the [bounty type guide](bounty-types/README.md).
+Maintainers show that an agent can build a working solution from one URL, then repair it when a requirement changes. Selected automation awards also demonstrate how an upstream event starts the repair. The [review guide](bounty-types/README.md) explains how to reproduce each result.
+
+Five open bounties fund [reusable tests](bounty-types/open/evaluation-frameworks.md) for both building and maintenance. Each demonstrates an agent learning from a failed repair and transferring the improvement to another project. The remaining open awards cover Docs Drift and Protocol Parameter Alert.
 
 ## Proposed budget
 
@@ -27,7 +29,9 @@ Amounts are proposed allocations. Confirm the scope, recipient, review route and
 
 ### Maintainer work · US$14,000
 
-Build or improve one reproducible developer workflow. Agree the exact task, fixture and expected result with the maintainer.
+> Use [URL], build [task].
+
+The maintainer chooses a public starting point. Two coding agents independently build the requested result with the project. An independent reviewer runs the same category checks on both results. Agree the task, fixture and expected result up front. Follow the [Phase 1 check](bounty-types/README.md#phase-1). Phase 1 requires no Cardano Dev Skills PR or merge.
 
 | Project | Shared brief | Proposed USD |
 | --- | --- | ---: |
@@ -58,17 +62,19 @@ US$1,250 covers a version-pinned workflow using an existing fixture. Kupo and Og
 
 #### Compatibility and regression · US$10,000
 
-Extend a verified baseline with one reproducible compatibility, regression or failure case. A project entering in Phase 2 can start from an existing public workflow. Confirm a distinct gap for each scope.
+> Use [URL], update [working implementation] to support [change].
+
+Start with a passing build or an existing public workflow. Introduce one controlled change and reproduce the expected failure. A fresh agent repairs the implementation. The reviewer checks the repair and replays all unaffected tests. Follow the [Phase 2 check](bounty-types/README.md#phase-2). A Cardano Dev Skills contribution is optional.
 
 | Project | Proposed check | Proposed USD |
 | --- | --- | ---: |
-| [Evolution SDK](https://github.com/IntersectMBO/evolution-sdk) | [SDK brief](bounty-types/maintainers/transaction-and-wallet-sdks.md) · Verify an agreed provider or wallet failure path. | 1,500 |
-| [Pallas](https://github.com/txpipe/pallas) | [Encoding brief](bounty-types/maintainers/transaction-encoding-and-inspection.md) · Verify transaction traversal with an existing block fixture. | 1,250 |
-| [cardano-hw-cli](https://github.com/vacuumlabs/cardano-hw-cli) | [Encoding brief](bounty-types/maintainers/transaction-encoding-and-inspection.md) · Verify an offline validation outcome using an existing unsigned fixture. | 1,250 |
+| [Evolution SDK](https://github.com/IntersectMBO/evolution-sdk) | [SDK brief](bounty-types/maintainers/transaction-and-wallet-sdks.md) · Handle a changed provider or wallet error and preserve the successful payment. | 1,500 |
+| [Pallas](https://github.com/txpipe/pallas) | [Encoding brief](bounty-types/maintainers/transaction-encoding-and-inspection.md) · Handle a changed transaction position in an existing block fixture and preserve earlier decoded fields. | 1,250 |
+| [cardano-hw-cli](https://github.com/vacuumlabs/cardano-hw-cli) | [Encoding brief](bounty-types/maintainers/transaction-encoding-and-inspection.md) · Handle an unsupported field offline and preserve valid unsigned input acceptance. | 1,250 |
 | [Yaci Store](https://github.com/bloxbean/yaci-store) | [Indexing brief](bounty-types/maintainers/chain-data-and-indexing.md) · Check query results after a controlled rollback or indexing interruption. | 1,500 |
 | [Kupo](https://github.com/CardanoSolutions/kupo) | [Indexing brief](bounty-types/maintainers/chain-data-and-indexing.md) · Check record recovery after a rollback or reconnect. | 1,500 |
 | [Ogmios](https://github.com/CardanoSolutions/ogmios) | [Indexing brief](bounty-types/maintainers/chain-data-and-indexing.md) · Check the RPC response after a controlled reconnect or supported version change. | 1,500 |
-| [Dolos](https://github.com/txpipe/dolos) | [Indexing brief](bounty-types/maintainers/chain-data-and-indexing.md) · Verify startup and one read query with an agreed fixture. | 1,500 |
+| [Dolos](https://github.com/txpipe/dolos) | [Indexing brief](bounty-types/maintainers/chain-data-and-indexing.md) · Adapt startup to a changed configuration and restore the original read query. | 1,500 |
 
 Dolos is conditional on maintainers confirming scope and capacity. Coordinate it with Pallas so each award has distinct evidence.
 
@@ -76,7 +82,7 @@ Dolos is conditional on maintainers confirming scope and capacity. Coordinate it
 
 Reserve **US$6,000 for up to four maintainer awards of US$1,500 each**. Select projects with a working baseline, a reproducible category check, and a maintainer ready to own the automation. An existing harness can establish the baseline.
 
-Demonstrate one routine from an agreed release, dependency change, or other upstream trigger through a verified proposed update. The routine detects the stale guidance, pin or fixture, runs the checks, and presents the evidence and proposed change for review. Use the [shared autonomous maintenance checks](bounty-types/README.md#autonomous-maintenance) and the examples in the relevant maintainer brief. Assign rewards after the baseline and scope are confirmed.
+Demonstrate one routine from an agreed release, dependency change, or other upstream trigger through a verified proposed update. The routine detects the change, initiates a repair and runs the fixed tests without a human prompt. It prepares a verified PR for human review. Use the [shared autonomous maintenance checks](bounty-types/README.md#autonomous-maintenance) and the examples in the relevant maintainer brief. Assign rewards after the baseline and scope are confirmed.
 
 ## Alternate scopes
 
@@ -95,6 +101,6 @@ Alternate scopes use available maintainer allocations after review.
 
 ## From proposal to issue
 
-1. For open evaluations, agree the shared host, reviewer and category scope. Contributors can use public releases and fixtures regardless of whether the demonstration projects take a maintainer bounty.
-2. For maintainer work, agree an unmet task, upstream issue, version, fixture and expected result with the responsible maintainer. Confirm eligibility and review any shortlist or participation exceptions before approving the scope.
+1. For open evaluations, agree the shared host, reviewer and category scope for both build and repair checks. Contributors can use public releases and fixtures regardless of whether the demonstration projects take a maintainer bounty.
+2. For maintainer work, agree an unmet task, entry URL, upstream issue, version, fixture, expected result and any change to replay with the responsible maintainer. Confirm eligibility and review any shortlist or participation exceptions before approving the scope.
 3. Track the approved scope with the [bounty issue template](.github/ISSUE_TEMPLATE/bounty.yml). Record funding approval, the reproducible check and the independent review.
