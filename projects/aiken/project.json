@@ -1,0 +1,5 @@
+{
+    "name": "aiken-validator",
+    "main_validator": "validators/spend.ak",
+    "test_command": "aiken check"
+}
