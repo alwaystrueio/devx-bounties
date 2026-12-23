@@ -1,0 +1,11 @@
+{
+  "network": "cardano-mainnet",
+  "watched_parameters": [
+    "max_block_size",
+    "max_tx_size",
+    "utxo_cost_per_byte",
+    "min_fee_a",
+    "collateral_percentage"
+  ],
+  "source_link_template": "https://api.koios.rest/api/v1/epoch_params?_epoch_no={epoch}"
+}
